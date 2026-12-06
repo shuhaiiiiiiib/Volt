@@ -1,199 +1,59 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <title>VOLT PULSE 01 | DROP 01</title>
-    <meta name="description" content="VOLT Pulse 01 - Limit Edition. Premium sneaker drop portfolio.">
-    <meta property="og:title" content="VOLT PULSE 01">
-    <meta property="og:type" content="website">
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
-    
-    <!-- Styles -->
-    <link rel="stylesheet" href="/styles/main.css">
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VOLT Pulse 01 — Drop 01</title><meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="VOLT Pulse 01. Limited to 312 pairs. Fictional brand — portfolio concept.">
+<meta property="og:title" content="VOLT Pulse 01 — Drop 01"><meta property="og:description" content="312 pairs. One drop.">
+<meta property="og:type" content="website"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500&family=Space+Mono&display=swap" rel="stylesheet">
+</head><body>
+<div id="loader"><div class="ld-t">VOLT</div><div class="ld-bar"><i></i></div><div class="ld-n mono">0%</div></div>
+<div id="bar"></div>
+<header id="nav"><a class="logo" href="#hero" aria-label="VOLT home">VOLT</a>
+<nav aria-label="Primary"><a href="#colors">Drop</a><a href="#details">Details</a><a href="#sizes">Sizes</a></nav>
+<a class="pill" href="#countdown">Notify Me</a></header>
 
-    <!-- Icons -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-</head>
-<body>
-    <!-- Loader -->
-    <div id="loader-wrapper">
-        <div id="loader-content">
-            <h1 class="loader-text">VOLT</h1>
-            <div class="loader-progress-bar"><div class="bar"></div></div>
-            <span class="loader-percent">0%</span>
-        </div>
-    </div>
+<div id="stage" aria-hidden="true"><div class="glow"></div>
+<div class="shoe-wrap" id="shoeWrap"><div class="float" id="float">
+<canvas id="shoe-canvas" width="1000" height="600"></canvas>
+<svg id="shoe-svg" viewBox="0 0 600 300" hidden><path d="M40 238h520c4 0 6-4 4-8l-6-14H52z" style="fill:#f5f5f5"/>
+<path d="M52 216h506l-8-26H70z" style="fill:var(--accent)"/>
+<path d="M60 190c0-60 40-96 92-104l30-44c6-8 18-8 26 0l22 26 120 48c40 14 120 22 186 42 22 6 26 28 22 40z" style="fill:#1a1a1a;stroke:#333;stroke-width:2"/>
+<path d="M170 100l50 30M200 84l50 30M230 70l50 30M262 66l50 24" stroke="#f5f5f5" stroke-width="5" stroke-linecap="round"/>
+<path d="M150 170c80-10 190 0 330 24" stroke="var(--accent)" stroke-width="10" fill="none" stroke-linecap="round"/>
+<circle cx="520" cy="172" r="6" style="fill:var(--accent)"/></svg>
+</div></div></div>
 
-    <!-- Film Grain -->
-    <div id="grain" aria-hidden="true"></div>
+<main>
+<section id="hero"><div class="hero-in">
+<h1 class="bg-t t-drop" aria-label="Drop 01"><span id="tDrop">DROP</span></h1><div class="bg-t t-01" id="t01">01</div>
+<p class="lbl l1 mono">VOLT PULSE 01</p><p class="lbl l2 mono">LIMITED 312 PAIRS</p><p class="lbl l3 mono">SS/26</p>
+<svg class="badge" viewBox="0 0 100 100"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text class="mono"><textPath href="#c">LIMITED EDITION • LIMITED EDITION •</textPath></text></svg>
+<div class="scroll mono" id="scrollInd">SCROLL<i></i></div></div></section>
 
-    <!-- Navigation -->
-    <nav id="navbar">
-        <a href="#" class="logo">VOLT</a>
-        <ul class="nav-links">
-            <li><a href="#hero">Drop</a></li>
-            <li><a href="#colorways">Details</a></li>
-            <li><a href="#sizing">Size</a></li>
-        </ul>
-        <button id="notify-btn" class="notify-pill">Notify Me</button>
-    </nav>
+<section id="colors"><div class="pin"><div class="cw">
+<p class="mono idx"><span id="cwIdx">01</span> / 03</p>
+<div class="mask"><h2 id="cwName">LIME SHOCK</h2></div><p id="cwDesc">Voltage-charged lime. Built to be seen from orbit.</p>
+<div class="dots"><button class="dot on" data-i="0" aria-label="Lime"></button><button class="dot" data-i="1" aria-label="Ice"></button><button class="dot" data-i="2" aria-label="Ember"></button></div></div></div></section>
 
-    <!-- Progress Bar -->
-    <div id="scroll-progress"></div>
+<section id="details"><div class="pin">
+<div class="card" data-i="0"><p class="mono">01/03</p><h3>VOLT-FOAM SOLE</h3><p>Responsive foam that returns every step.</p><span class="chip mono">-18% WEIGHT</span><i class="ln"></i></div>
+<div class="card" data-i="1"><p class="mono">02/03</p><h3>MESH UPPER</h3><p>Open-weave knit. Breathes like nothing.</p><span class="chip mono">3X AIRFLOW</span><i class="ln"></i></div>
+<div class="card" data-i="2"><p class="mono">03/03</p><h3>LOCK LACE SYSTEM</h3><p>One pull. Zero slip.</p><span class="chip mono">2s ON</span><i class="ln"></i></div>
+<span class="hot" id="hot"></span></div></section>
 
-    <!-- Main Content -->
-    <main>
-        
-        <!-- Section 0: Loader (Handled in JS, but DOM structure here) -->
-        <!-- Handled by loader.js logic overlaying main -->
+<section id="countdown"><div class="c-in"><div class="mask"><h2 id="dropsIn">DROPS IN</h2></div>
+<div class="timer" id="timer"><b>0</b><b>2</b><em>:</em><b>1</b><b>4</b><em>:</em><b>5</b><b>5</b></div>
+<p class="mono">STOCK 312 PAIRS</p>
+<form id="notify" novalidate><input id="email" type="email" placeholder="you@email.com" aria-label="Email" required><button type="submit" id="nbtn" class="pill">NOTIFY ME</button></form>
+<p id="nmsg" class="mono" aria-live="polite"></p><div id="confetti"></div></div>
+<div class="marq"><div id="marq" class="mono"></div></div></section>
 
-        <!-- Section 1: Hero -->
-        <section id="hero" class="section pinned">
-            <div class="hero-bg-text">DROP</div>
-            <div class="hero-subtext">01</div>
-            
-            <div class="canvas-container">
-                <div id="shoe-canvas-outer"></div>
-                <!-- Fallback SVG Container -->
-                <svg id="shoe-fallback" class="fallback-svg" viewBox="0 0 500 300" preserveAspectRatio="xMidYMid meet" style="display:none;">
-                    <!-- Path will be injected by JS -->
-                </svg>
-            </div>
+<section id="sizes"><div class="s-in"><h2>PICK YOUR SIZE</h2><div id="grid" class="grid"></div><a class="guide mono" href="#sizes">Size guide</a></div></section>
 
-            <div class="hero-content">
-                <h2 class="split-text">VOLT PULSE 01</h2>
-                <p class="meta">LIMITED 312 PAIRS &nbsp; SS/26</p>
-            </div>
-
-            <div class="scroll-indicator">
-                <span>SCROLL</span>
-                <div class="line"></div>
-            </div>
-        </section>
-
-        <!-- Section 2: Colorways -->
-        <section id="colorways" class="section pinned">
-            <div class="cc-container">
-                <div class="cc-shoe-wrapper">
-                    <!-- Canvas for this section too -->
-                    <div id="cc-canvas-wrapper"></div>
-                    <svg id="cc-fallback" style="display:none;"></svg>
-                </div>
-                
-                <div class="cc-info">
-                    <h3 class="color-name" id="current-color-name">LIME SHOCK</h3>
-                    <p class="color-desc">Acid green reactive foam with ionic traction.</p>
-                    <div class="dots-container">
-                        <button class="dot active" data-color="lime">
-                            <span class="ring"></span>
-                        </button>
-                        <button class="dot" data-color="ice">
-                            <span class="ring"></span>
-                        </button>
-                        <button class="dot" data-color="ember">
-                            <span class="ring"></span>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 3: Details -->
-        <section id="details" class="section pinned">
-            <div class="detail-wrapper">
-                <div class="detail-shoe-wrap">
-                    <canvas id="detail-canvas"></canvas>
-                </div>
-                <div class="hotspots-container">
-                    <!-- Hotspot injected by JS -->
-                    <div class="hotspot active" data-target="sole">
-                        <svg class="marker-path" viewBox="0 0 100 50"><path d="" /></svg>
-                        <div class="card">
-                            <span class="num">01/03</span>
-                            <h4>VOLT-FOAM SOLE</h4>
-                            <p>Reactive responsive cushioning.</p>
-                            <span class="spec">-18% WEIGHT</span>
-                        </div>
-                    </div>
-                    <div class="hotspot" data-target="mesh">
-                        <svg class="marker-path" viewBox="0 0 100 50"><path d="" /></svg>
-                        <div class="card">
-                            <span class="num">02/03</span>
-                            <h4>AERO MESH</h4>
-                            <p>Engineered breathability grid.</p>
-                            <span class="spec">+12% AIRFLOW</span>
-                        </div>
-                    </div>
-                    <div class="hotspot" data-target="lacing">
-                        <svg class="marker-path" viewBox="0 0 100 50"><path d="" /></svg>
-                        <div class="card">
-                            <span class="num">03/03</span>
-                            <h4>LOCK LACE</h4>
-                            <p>Micro-lock adjustment system.</p>
-                            <span class="spec">FAST LOCK</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 4: Countdown -->
-        <section id="countdown" class="section pinned">
-            <h2 class="mask-reveal-text">DROPS IN</h2>
-            <div class="time-container">
-                <div class="digit-group"><span class="num" data-time="h">00</span><span class="label">HOURS</span></div>
-                <div class="digit-group"><span class="num" data-time="m">00</span><span class="label">MINUTES</span></div>
-                <div class="digit-group"><span class="num" data-time="s">00</span><span class="label">SECONDS</span></div>
-            </div>
-            
-            <p class="stock-status">STOCK 312 PAIRS</p>
-
-            <form id="notify-form" class="notify-input-group">
-                <input type="email" placeholder="ENTER YOUR EMAIL" required aria-label="Email address">
-                <button type="submit" id="notify-btn-sub">NOTIFY ME</button>
-            </form>
-            
-            <div class="marquee-strip">
-                <span>VOLT PULSE 01 — DROP 01 — LIMITED —</span>
-                <span>VOLT PULSE 01 — DROP 01 — LIMITED —</span>
-            </div>
-        </section>
-
-        <!-- Section 5: Sizes -->
-        <section id="sizes" class="section pinned">
-            <h2 class="split-text">SIZE SELECTOR</h2>
-            <div class="size-grid" id="size-list">
-                <!-- Injected via JS -->
-            </div>
-            <button id="add-to-cart-btn" disabled style="opacity: 0.5; pointer-events: none;">COP IT</button>
-        </section>
-
-        <!-- Section 6: Footer -->
-        <footer class="footer section">
-            <a href="#" class="cta-magnet">COP IT NOW</a>
-            
-            <div class="stock-bar-container">
-                <div class="stock-fill"></div>
-                <span class="stock-label">34% REMAINING</span>
-            </div>
-
-            <ul class="footer-social">
-                <li>INSTAGRAM</li>
-                <li>X (TWITTER)</li>
-                <li>TIKTOK</li>
-            </ul>
-            
-            <p class="copyright">©️ 2026 VOLT. Fictional brand — portfolio concept.</p>
-        </footer>
-
-    </main>
-
-    <!-- Global Assets -->
-    <script type="module" src="/src/main.js"></script>
-</body>
-</html>
+<section id="cta"><div class="cta-in"><button id="cop" class="cop"><span id="copT">COP IT</span></button>
+<div class="stock"><div class="track"><i id="fill"></i></div><p class="mono"><span id="pct">0</span>% CLAIMED</p></div></div>
+<footer><div class="mono"><a href="#">Instagram</a> <a href="#">X</a> <a href="#">TikTok</a></div>
+<p class="mono">© 2026 VOLT. Fictional brand — portfolio concept.</p><p class="mono">Designed &amp; built by [YOUR NAME]</p></footer></section>
+</main>
+<script type="module" src="/src/main.js"></script></body></html>
